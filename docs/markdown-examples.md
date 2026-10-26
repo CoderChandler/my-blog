@@ -1,3 +1,10 @@
+<!--
+  ⚠️ 这是 VitePress 官方模板的「Markdown 语法演示页」，不是你的内容。
+  它演示写法：代码高亮、表格、自定义容器（::: tip）等。
+  用法：当语法速查表看，看完可以删掉这个文件，
+        同时删掉首页 index.md 里指向 /markdown-examples 的那个按钮。
+-->
+
 # Markdown Extension Examples
 
 This page demonstrates some of the built-in markdown extensions provided by VitePress.

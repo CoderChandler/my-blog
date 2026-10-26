@@ -1,4 +1,9 @@
 ---
+# ⚠️ 这是 VitePress 官方模板的「运行时 API 演示页」，不是你的内容。
+# 看不懂很正常 —— 它演示的是用 Vue 代码读取站点数据，日常写笔记用不到。
+# 建议：和 markdown-examples.md 一起删掉，并删掉首页对应按钮。
+#
+# 🚫 不用改：outline: deep = 右侧目录显示到三级标题
 outline: deep
 ---
 
