@@ -1,0 +1,14 @@
+/*
+ * 站点自定义样式（覆盖 Teek 默认值）
+ */
+
+/*
+ * Banner 底部白色波浪。
+ * Teek 在暗色模式下会把波浪改成深灰色，和深色 Banner 糊在一起看不见，
+ * 这里两种模式都保持白色。
+ */
+:root.dark {
+  --tk-waves-fill-color-1: hsla(0, 0%, 99.2%, 0.7);
+  --tk-waves-fill-color-2: hsla(0, 0%, 99.2%, 0.5);
+  --tk-waves-fill-color-3: hsla(0, 0%, 99.2%, 0.3);
+}

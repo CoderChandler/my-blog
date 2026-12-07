@@ -1,5 +1,6 @@
 ---
 title: About
+inHomePost: false
 ---
 
 <!--

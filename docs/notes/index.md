@@ -1,5 +1,6 @@
 ---
 title: 笔记列表
+inHomePost: false
 ---
 # 📖 我的笔记
 
@@ -10,5 +11,5 @@ title: 笔记列表
         否则「侧边栏有、列表页没有」或者反过来。
 -->
 
-- [VitePress 博客搭建](/notes/vitepress)
-- [单片机学习记录](/notes/mcu)
+- [VitePress 博客搭建](/notes/ai/vitepress)
+- [单片机学习记录](/notes/ai/mcu)

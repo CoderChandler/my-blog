@@ -15,8 +15,22 @@
  * ============================================================
  */
 import { defineConfig } from 'vitepress'
+// Teek 主题配置（外观、博客功能都在 teek-config.ts 里改）
+import { teekConfig } from './teek-config'
 
 export default defineConfig({
+  // 注册 Teek 主题配置
+  extends: teekConfig,
+
+  vite: {
+    build: {
+      target: 'esnext',
+      // esbuild 在 Windows 11 + Node 24 上有已知临时文件竞态（evanw/esbuild#4559），
+      // 大 chunk 压缩会随机失败，因此改用 terser。
+      minify: 'terser'
+    }
+  },
+
   /**
    * ⚠️ 谨慎改：站点部署的子路径（前后都要带斜杠）
    *
@@ -46,7 +60,9 @@ export default defineConfig({
      */
     nav: [
       { text: 'Home', link: '/' },
-      { text: '笔记', link: '/notes/' },
+      { text: '人工智能', link: '/notes/ai/' },
+      { text: '数据结构', link: '/notes/structure/' },
+      { text: '算法详解', link: '/notes/algorithm/' },
       { text: '关于', link: '/about' }
     ],
 
@@ -62,16 +78,35 @@ export default defineConfig({
      *   （不加也能通过网址直接访问，只是没人能找到入口）
      */
     sidebar: {
-      '/notes/': [
+      '/notes/ai/': [
         {
-          text: '编程笔记', // ✅ 分组标题，随便改
+          text: 'AI笔记', // ✅ 分组标题，随便改
           items: [
             // 🌟 你的笔记列表：一行对应 docs/notes/ 下的一个 .md 文件
-            { text: 'VitePress 搭建博客', link: '/notes/vitepress' },
-            { text: '单片机学习记录', link: '/notes/mcu' }
+            { text: 'VitePress 搭建博客', link: '/notes/ai/vitepress' },
+            { text: '单片机学习记录', link: '/notes/ai/mcu' }
           ]
         }
-      ]
+      ],
+      '/notes/algorithm/': [
+        {
+          text: '算法详解', // ✅ 分组标题，随便改
+          items: [
+            // 🌟 你的笔记列表：一行对应 docs/notes/ 下的一个 .md 文件
+            { text: '算法详解', link: '/notes/algorithm' },
+          ]
+        }
+      ],
+      '/notes/structure/': [
+        {
+          text: '常用数据结构', // ✅ 分组标题，随便改
+          items: [
+            // 🌟 你的笔记列表：一行对应 docs/notes/structure/ 下的一个 .md 文件
+            { text: '数据结构 Structure', link: '/notes/structure' }
+          ]
+        }
+      ],
+
     },
 
     /**

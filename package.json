@@ -5,6 +5,8 @@
     "docs:preview": "vitepress preview docs"
   },
   "devDependencies": {
-    "vitepress": "^1.6.4"
+    "terser": "^5.51.4",
+    "vitepress": "^1.6.4",
+    "vitepress-theme-teek": "^1.6.3"
   }
 }
