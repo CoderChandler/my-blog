@@ -63,7 +63,7 @@ export const teekConfig = defineTeekConfig({
     //   {
     //     title: '入口标题',
     //     details: '一句说明',
-    //     link: '/notes/ai/'
+    //     link: '/notes/system/'
     //   }
     // ]
   },
@@ -104,9 +104,9 @@ export const teekConfig = defineTeekConfig({
    * 标签、分类卡片不展示；站点统计计数不准，保持关闭；友链暂时不用。
    */
   homeCardListPosition: 'right',
-  homeCardSort: ['topArticle'],
+  homeCardSort: [],
   topArticle: {
-    dateFormat: 'yyyy-MM-dd'
+    enabled: false
   },
   tag: {
     enabled: false

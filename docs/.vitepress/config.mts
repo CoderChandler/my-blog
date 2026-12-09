@@ -60,10 +60,10 @@ export default defineConfig({
      */
     nav: [
       { text: 'Home', link: '/' },
-      { text: '人工智能', link: '/notes/ai/' },
-      { text: '数据结构', link: '/notes/structure/' },
-      { text: '算法详解', link: '/notes/algorithm/' },
-      { text: '关于', link: '/about' }
+      { text: '计算机系统', link: '/notes/system/' },
+      { text: '数构解析&算法详解', link: '/notes/dsa/' },
+      { text: '硅基电子', link: '/notes/electronics/' },
+      { text: '茶余偶谈', link: '/notes/essays/' }
     ],
 
     /**
@@ -78,31 +78,39 @@ export default defineConfig({
      *   （不加也能通过网址直接访问，只是没人能找到入口）
      */
     sidebar: {
-      '/notes/ai/': [
+      '/notes/system/': [
         {
-          text: 'AI笔记', // ✅ 分组标题，随便改
+          text: '计算机系统', // ✅ 分组标题，随便改
           items: [
-            // 🌟 你的笔记列表：一行对应 docs/notes/ 下的一个 .md 文件
-            { text: 'VitePress 搭建博客', link: '/notes/ai/vitepress' },
-            { text: '单片机学习记录', link: '/notes/ai/mcu' }
+            // 🌟 你的笔记列表：一行对应 docs/notes/system/ 下的一个 .md 文件
+            { text: '计算机系统', link: '/notes/system' }
           ]
         }
       ],
-      '/notes/algorithm/': [
+      '/notes/electronics/': [
         {
-          text: '算法详解', // ✅ 分组标题，随便改
+          text: '硅基电子', // ✅ 分组标题，随便改
           items: [
-            // 🌟 你的笔记列表：一行对应 docs/notes/ 下的一个 .md 文件
-            { text: '算法详解', link: '/notes/algorithm' },
+            // 🌟 你的笔记列表：一行对应 docs/notes/electronics/ 下的一个 .md 文件
+            { text: '硅基电子', link: '/notes/electronics' }
           ]
         }
       ],
-      '/notes/structure/': [
+      '/notes/dsa/': [
         {
-          text: '常用数据结构', // ✅ 分组标题，随便改
+          text: '数构解析&算法详解', // ✅ 分组标题，随便改
           items: [
-            // 🌟 你的笔记列表：一行对应 docs/notes/structure/ 下的一个 .md 文件
-            { text: '数据结构 Structure', link: '/notes/structure' }
+            // 🌟 你的笔记列表：一行对应 docs/notes/dsa/ 下的一个 .md 文件
+            { text: '数构解析&算法详解', link: '/notes/dsa' }
+          ]
+        }
+      ],
+      '/notes/essays/': [
+        {
+          text: '茶余偶谈', // ✅ 分组标题，随便改
+          items: [
+            // 🌟 你的笔记列表：一行对应 docs/notes/essays/ 下的一个 .md 文件
+            { text: '茶余偶谈', link: '/notes/essays' }
           ]
         }
       ],

@@ -12,3 +12,11 @@
   --tk-waves-fill-color-2: hsla(0, 0%, 99.2%, 0.5);
   --tk-waves-fill-color-3: hsla(0, 0%, 99.2%, 0.3);
 }
+
+/*
+ * 正文段落首行缩进两字。
+ * 在站点统一处理，笔记源文件里就不用手动打空格了。
+ */
+.vp-doc p {
+  text-indent: 2em;
+}

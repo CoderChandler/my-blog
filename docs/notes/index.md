@@ -10,6 +10,3 @@ inHomePost: false
   注意：路径不带 .md，并且要和 config.mts 里 sidebar 的那一行保持一致，
         否则「侧边栏有、列表页没有」或者反过来。
 -->
-
-- [VitePress 博客搭建](/notes/ai/vitepress)
-- [单片机学习记录](/notes/ai/mcu)

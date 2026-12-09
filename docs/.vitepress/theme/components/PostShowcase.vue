@@ -46,7 +46,11 @@ const excerptOf = (post: HomePost) =>
 </script>
 
 <template>
-  <ul class="tk-showcase">
+  <div v-if="!list.length" class="tk-showcase__empty">
+    <p class="tk-showcase__empty-title">暂无文章</p>
+    <p class="tk-showcase__empty-desc">笔记整理中，敬请期待。</p>
+  </div>
+  <ul v-else class="tk-showcase">
     <li v-for="(post, index) in list" :key="post.url">
       <a
         class="tk-showcase__item"
@@ -85,6 +89,24 @@ const excerptOf = (post: HomePost) =>
   list-style: none;
   margin: 0;
   padding: 0;
+}
+
+.tk-showcase__empty {
+  padding: 72px 0;
+  text-align: center;
+}
+
+.tk-showcase__empty-title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--vp-c-text-2);
+}
+
+.tk-showcase__empty-desc {
+  margin: 8px 0 0;
+  font-size: 13px;
+  color: var(--tk-text-color-secondary);
 }
 
 .tk-showcase > li + li {
